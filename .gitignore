@@ -1,0 +1,24 @@
+# Unrelated hardware project sitting in this folder — keep it OUT of the public repo
+teensy_firmware/
+teensy_link.py
+
+# User-specific runtime state — don't commit personal settings to the public repo
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec.bak
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
